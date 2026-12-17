@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="200" viewBox="0 0 880 200">
+<rect x=".5" y=".5" width="879" height="199" rx="12" fill="#11131b" stroke="#23273a"/>
+<text x="24" y="38" fill="#a78bfa" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.5">CONTRIBUIÇÕES — ÚLTIMOS 12 MESES</text>
+<text x="440.0" y="105.0" text-anchor="middle" fill="#e6e7ee" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600">O calendário será gerado após a primeira execução.</text>
+</svg>
