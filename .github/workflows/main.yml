@@ -1,10 +1,11 @@
+
 name: Atualizar estatísticas do perfil
 
 on:
   push:
     branches: [main]
   schedule:
-    - cron: "17 6 * * *" # Todos os dias às 03:17, horário de Brasília (UTC-3)
+    - cron: "17 6 * * *"
   workflow_dispatch:
 
 permissions:
