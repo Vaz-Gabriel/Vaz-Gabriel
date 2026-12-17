@@ -25,7 +25,7 @@ jobs:
 
       - name: Gerar cards com dados reais
         env:
-          GH_TOKEN: ${{ secrets.METRICS_TOKEN }}
+          GH_TOKEN: ${{ secrets.GH_STATS_TOKEN }}
           GH_USER: ${{ github.repository_owner }}
         run: python profile/gen_stats.py
 
